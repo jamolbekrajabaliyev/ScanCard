@@ -2,7 +2,7 @@
 //  CardPANExtractor.swift
 //  SwiftLesson
 //
-//  Created by Muhriddinbek Samidov on 19/02/26.
+//  Created by Leon on 19/02/26.
 //
 
 

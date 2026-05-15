@@ -2,7 +2,7 @@
 //  CardScanType.swift
 //  SwiftLesson
 //
-//  Created by Muhriddinbek Samidov on 24/02/26.
+//  Created by Leon on 24/02/26.
 //
 
 
